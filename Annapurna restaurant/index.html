@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Annapurna Restaurant</title>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">Annapurna Restaurant</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#order">Order</a></li>
+            <li><a href="#reservation">Reserve</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Annapurna Restaurant</h1>
+            <p class="subtitle">Exquisite Dining Under the Stars</p>
+            <a href="#reservation" class="cta-button">Reserve Your Table</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-text">
+            <h2 class="section-title">Our Story</h2>
+            <p>Nestled in a charming courtyard adorned with lush greenery and ambient lighting, La Terrazza offers an unforgettable dining experience that celebrates the finest culinary traditions.</p>
+            <p>Our chefs craft each dish with passion and precision, using only the freshest seasonal ingredients sourced from local artisans and farmers. Every meal is a journey through flavors, textures, and aromas that tell a story of excellence.</p>
+            <p>Join us for an evening of refined elegance, where exceptional food meets impeccable service in an atmosphere of timeless beauty.</p>
+        </div>
+        <div class="about-image">
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-category">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Burrata & Heirloom Tomatoes</h3>
+                        <span class="price">₹180</span>
+                    </div>
+                    <p>Creamy burrata, vine-ripened tomatoes, basil oil, aged balsamic</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Seared Scallops</h3>
+                        <span class="price">₹240</span>
+                    </div>
+                    <p>Pan-seared diver scallops, cauliflower purée, crispy prosciutto</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Lobster Bisque</h3>
+                        <span class="price">₹160</span>
+                    </div>
+                    <p>Rich lobster bisque, cognac cream, chive oil</p>
+                </div>
+            </div>
+            <div class="menu-category">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Grilled Ribeye</h3>
+                        <span class="price">₹480</span>
+                    </div>
+                    <p>Prime ribeye, truffle butter, roasted vegetables, potato gratin</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Pan-Seared Halibut</h3>
+                        <span class="price">₹420</span>
+                    </div>
+                    <p>Wild halibut, lemon beurre blanc, asparagus, fingerling potatoes</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Mushroom Risotto</h3>
+                        <span class="price">₹320</span>
+                    </div>
+                    <p>Creamy arborio risotto, wild mushrooms, parmesan, truffle oil</p>
+                </div>
+            </div>
+            <div class="menu-category">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Chocolate Fondant</h3>
+                        <span class="price">₹140</span>
+                    </div>
+                    <p>Warm chocolate cake, molten center, vanilla ice cream</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Crème Brûlée</h3>
+                        <span class="price">₹120</span>
+                    </div>
+                    <p>Classic vanilla custard, caramelized sugar, fresh berries</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3>Tiramisu</h3>
+                        <span class="price">₹130</span>
+                    </div>
+                    <p>Espresso-soaked ladyfingers, mascarpone, cocoa dust</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="order-section">
+        <h2 class="section-title">Order Online</h2>
+        <div class="order-grid">
+            <div class="order-items">
+                <div class="order-item">
+                    <div class="item-details">
+                        <h4>Burrata & Heirloom Tomatoes</h4>
+                        <p>₹180.00</p>
+                    </div>
+                    <div class="quantity-controls">
+                        <button class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                        <span class="quantity">0</span>
+                        <button class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                    </div>
+                </div>
+                <div class="order-item">
+                    <div class="item-details">
+                        <h4>Seared Scallops</h4>
+                        <p>₹240.00</p>
+                    </div>
+                    <div class="quantity-controls">
+                        <button class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                        <span class="quantity">0</span>
+                        <button class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                    </div>
+                </div>
+                <div class="order-item">
+                    <div class="item-details">
+                        <h4>Grilled Ribeye</h4>
+                        <p>₹480.00</p>
+                    </div>
+                    <div class="quantity-controls">
+                        <button class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                        <span class="quantity">0</span>
+                        <button class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                    </div>
+                </div>
+                <div class="order-item">
+                    <div class="item-details">
+                        <h4>Pan-Seared Halibut</h4>
+                        <p>₹420.00</p>
+                    </div>
+                    <div class="quantity-controls">
+                        <button class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                        <span class="quantity">0</span>
+                        <button class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                    </div>
+                </div>
+                <div class="order-item">
+                    <div class="item-details">
+                        <h4>Chocolate Fondant</h4>
+                        <p>₹140.00</p>
+                    </div>
+                    <div class="quantity-controls">
+                        <button class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                        <span class="quantity">0</span>
+                        <button class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-line">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">₹0.00</span>
+                </div>
+                <div class="summary-line">
+                    <span>GST (18%):</span>
+                    <span id="tax">₹0.00</span>
+                </div>
+                <div class="summary-line total">
+                    <span>Total:</span>
+                    <span id="total">₹0.00</span>
+                </div>
+
+                <div class="payment-methods">
+                    <h4>Payment Method</h4>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="card" checked>
+                        <span>💳 Credit/Debit Card</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="paypal">
+                        <span>📱 PayPal</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="cash">
+                        <span>💵 Cash on Delivery</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="upi">
+                        <span>📲 UPI / Digital Wallet</span>
+                    </label>
+                </div>
+
+                <button class="checkout-btn" onclick="processCheckout()">Proceed to Checkout</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="reservation">
+        <h2 class="section-title">Make a Reservation</h2>
+        <form class="reservation-form" onsubmit="submitReservation(event)">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" required placeholder="+91 xxxxxxxxxx">
+            </div>
+            <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+            </div>
+            <div class="form-group">
+                <label for="time">Time</label>
+                <select id="time" required>
+                    <option value="">Select Time</option>
+                    <option value="17:00">5:00 PM</option>
+                    <option value="17:30">5:30 PM</option>
+                    <option value="18:00">6:00 PM</option>
+                    <option value="18:30">6:30 PM</option>
+                    <option value="19:00">7:00 PM</option>
+                    <option value="19:30">7:30 PM</option>
+                    <option value="20:00">8:00 PM</option>
+                    <option value="20:30">8:30 PM</option>
+                    <option value="21:00">9:00 PM</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" required>
+                    <option value="">Select Guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="7">7+ Guests</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Special Requests (Optional)</label>
+                <textarea id="message" rows="4" placeholder="Any dietary restrictions or special occasions?"></textarea>
+            </div>
+            <button type="submit" class="cta-button" style="width: 100%; text-align: center;">Reserve Table</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Location</h4>
+                <p>Near DD Mall</p>
+                <p>City Center, GWALIOR</p>
+                <p>INDIA</p>
+            </div>
+            <div class="footer-section">
+                <h4>Hours</h4>
+                <p>Monday - Thursday: 5:00 PM - 10:00 PM</p>
+                <p>Friday - Saturday: 5:00 PM - 11:00 PM</p>
+                <p>Sunday: 4:00 PM - 9:00 PM</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <a href="tel:+91 9785496325">+91 (978) 549-6325</a>
+                <a href="mailto: annapurna777@gmail.com">annapurna777@gmail.com</a>
+                <p style="margin-top: 1rem;">Follow us on social media</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 La Terrazza. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal()">&times;</button>
+            <h2>Success!</h2>
+            <p id="modalMessage">Your request has been processed successfully.</p>
+            <button class="cta-button" style="margin-top: 2rem;" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
